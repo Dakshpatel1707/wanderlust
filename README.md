@@ -1,1 +1,1 @@
-A full-stack travel accommodation booking platform built with Node.js, Express.js, MongoDB, HTML, CSS, and JavaScript, featuring authentication, property listings, reviews, image uploads, maps, and responsive design.
+
