@@ -100,7 +100,9 @@ app.use("/listings/:id/reviews",reviewRouter);
 app.use("/",userRouter)
 
 
-
+app.get("/", (req, res) => {
+    res.redirect("/listings");
+});
 
 
 // middleware for Expresserror
